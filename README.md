@@ -19,7 +19,7 @@ Free to use, with no account and no watermark. You need a computer running OBS a
 - **Placement.** Move the board to another corner or change its size from your phone during the match.
 - **Saved looks.** Save a look in your browser for next week, or export it as a file.
 
-![A gridiron scorebug over a match on stream, beside the phone that scores it](assets/stream-and-phone-1920x1080.webp)
+![A selection of Signature and Iconic scorebugs for gridiron, basketball, soccer, tennis, rugby and baseball](assets/boards-1920x1080.webp)
 
 ## Get started
 
@@ -30,7 +30,7 @@ Free to use, with no account and no watermark. You need a computer running OBS a
 
 For StreamYard, add the scorebug in OBS and send OBS to StreamYard as a virtual camera.
 
-![The Signature and Iconic scorebugs for rugby](assets/signature-and-iconic-1920x1080.webp)
+![A gridiron scorebug over a match on stream, beside the phone that scores it](assets/stream-and-phone-1920x1080.webp)
 
 This repository contains public product information. The application source is not published here.
 
