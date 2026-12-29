@@ -1,14 +1,19 @@
 # uScore
 
-Live sports scorebugs for OBS. Pick a sport and a style, add your teams, then paste one link into OBS and score the match from your phone.
+Live sports scorebugs for OBS and for your Windows desktop.
 
-**[Open uScore](https://uscore.club/) · [OBS Setup](https://uscore.club/obs.html)**
+- **uScore Stream** puts a scorebug in OBS for your own match. You add the teams and score it from your phone.
+- **uScore Live** is a Windows app that follows a real game and keeps its score above your other windows.
 
-Free to use, with no account and no watermark. You need a computer running OBS and a phone to score on.
+**[Open uScore Stream](https://uscore.club/) · [Download uScore Live for Windows](https://github.com/mitchivin/uscore/releases/latest) · [OBS Setup](https://uscore.club/obs.html)**
+
+Free to use, with no account and no watermark. Stream needs a computer running OBS and a phone to score on.
 
 [![uScore home page with a gridiron scorebug, a choice of sports, and the Signature and Iconic styles](assets/uscore-home-1920x1080.webp)](https://uscore.club/)
 
 ## Features
+
+### uScore Stream
 
 - **Sports.** Gridiron, rugby, soccer, basketball, baseball, softball and tennis. The phone controls change to suit the sport.
 - **Signature boards.** Solid blocks in your team colours. Change the finish, lettering and lighting in the Studio.
@@ -21,7 +26,20 @@ Free to use, with no account and no watermark. You need a computer running OBS a
 
 ![A selection of Signature and Iconic scorebugs for gridiron, basketball, soccer, tennis, rugby and baseball](assets/boards-1920x1080.webp)
 
+### uScore Live
+
+- **Games.** Follow the Premier League, NBA, NFL, MLB, NRL and more. Search for a team or league, or show only the games being played now.
+- **On your desktop.** Drag the scorebug where you want it. It stays above your other windows and opens in the same place next time.
+- **Boards.** The Signature and Iconic boards from Stream. Live remembers the one you pick for each sport.
+- **Size.** Compact, Standard or Large.
+- **Favourites.** Star your teams and leagues to see their games first.
+- **Delayed scores.** Live marks a score as delayed when it can't check the latest one.
+
+[![uScore Live page with a New Zealand and South Africa rugby scorebug, a choice of sports, and the Windows download](assets/uscore-live-1920x1080.webp)](https://uscore.club/live.html)
+
 ## Get started
+
+### uScore Stream
 
 1. Open [uscore.club](https://uscore.club/) on your computer, choose your sport and style, then add your teams.
 2. Press **Get OBS Link** and copy the overlay link.
@@ -32,12 +50,23 @@ For StreamYard, add the scorebug in OBS and send OBS to StreamYard as a virtual 
 
 ![A gridiron scorebug over a match on stream, beside the phone that scores it](assets/stream-and-phone-1920x1080.webp)
 
-This repository contains public product information. The application source is not published here.
+### uScore Live
+
+1. Download the **Setup installer** from [Releases](https://github.com/mitchivin/uscore/releases/latest) and run it. You need a 64-bit Windows PC with an Intel or AMD processor.
+2. The installer isn't signed, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
+3. Pick a game from the **Games** list. Its scorebug appears on your desktop.
+4. Open **Settings** to change the board, the size and your favourite teams.
+
+![The uScore Live Games list open beside a desktop, with the chosen basketball game on a scorebug in the corner](assets/live-on-the-desktop-1920x1080.webp)
+
+This repository contains public product information and release downloads. The application source is not published here.
 
 ## Learn more
 
 - [OBS setup](https://uscore.club/obs.html)
 - [All sports](https://uscore.club/sports.html)
+- [Scorebug gallery](https://uscore.club/gallery.html)
+- [uScore Live](https://uscore.club/live.html)
 
 ## Related
 
@@ -59,4 +88,4 @@ This repository contains public product information. The application source is n
 
 Built by [Mitch Ivin](https://mitchivin.com/).
 
-The teams shown are made up. Screenshots captured at 1920 × 1080.
+The Stream teams are made up, and the Live pictures show demo scores. Screenshots captured at 1920 × 1080.
