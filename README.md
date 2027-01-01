@@ -2,12 +2,12 @@
 
 Live sports scorebugs for OBS and for your Windows desktop.
 
-- **uScore Stream** puts a scorebug in OBS for your own match. You add the teams and score it from your phone.
+- **uScore Stream** puts a scorebug on your stream for your own match. You add the teams and score it from your phone.
 - **uScore Live** is a Windows app that follows a real game and keeps its score above your other windows.
 
-**[Open uScore Stream](https://uscore.club/) · [Download uScore Live for Windows](https://github.com/mitchivin/uscore/releases/latest) · [OBS Setup](https://uscore.club/obs.html)**
+**[Open uScore Stream](https://uscore.club/) · [Download uScore Live for Windows](https://github.com/mitchivin/uscore/releases/latest) · [Setup](https://uscore.club/obs.html)**
 
-Free to use, with no account and no watermark. Stream needs a computer running OBS and a phone to score on.
+Free to use, with no account and no watermark. Stream needs a computer running OBS, or another streaming app with a Browser Source, and a phone to score on.
 
 [![uScore home page with a gridiron scorebug, a choice of sports, and the Signature and Iconic styles](assets/uscore-home-1920x1080.webp)](https://uscore.club/)
 
@@ -15,16 +15,19 @@ Free to use, with no account and no watermark. Stream needs a computer running O
 
 ### uScore Stream
 
-- **Sports.** Gridiron, rugby, soccer, basketball, baseball, softball and tennis. The phone controls change to suit the sport.
+- **Sports.** Gridiron, rugby, rugby league, soccer, basketball, baseball, softball and tennis. The phone controls change to suit the sport.
 - **Signature boards.** Solid blocks in your team colours. Change the finish, lettering and lighting in the Studio.
 - **Iconic boards.** Drawn after TV scorebugs, with their own finish. Your teams, colours and score go straight onto them.
 - **Teams.** Type your own names, set the colours and upload your logos, or start from one of the example clubs.
 - **Phone scoring.** Scan a QR code to get the scoring, clocks and Undo for your sport. Two phones can score the same match.
+- **Stream Deck.** A free plugin for Windows and Mac puts your score, clock and team colours on the keys. Your phone still works beside it.
 - **Dropped connections.** Your phone keeps every tap while it's offline and sends them when it reconnects.
 - **Placement.** Move the board to another corner or change its size from your phone during the match.
 - **Saved looks.** Save a look in your browser for next week, or export it as a file.
 
-![A selection of Signature and Iconic scorebugs for gridiron, basketball, soccer, tennis, rugby and baseball](assets/boards-1920x1080.webp)
+![A selection of Signature and Iconic scorebugs for gridiron, basketball, soccer, tennis, rugby, baseball and rugby league](assets/boards-1920x1080.webp)
+
+[![Stream Deck page with a rugby scorebug beside the Stream Deck keys that score it](assets/stream-deck-1920x1080.webp)](https://uscore.club/stream-deck.html)
 
 ### uScore Live
 
@@ -42,11 +45,11 @@ Free to use, with no account and no watermark. Stream needs a computer running O
 ### uScore Stream
 
 1. Open [uscore.club](https://uscore.club/) on your computer, choose your sport and style, then add your teams.
-2. Press **Get OBS Link** and copy the overlay link.
+2. Press **Get Overlay Link** and copy the overlay link.
 3. Add a Browser Source in OBS and paste the link in. Set it to 1920 × 1080, empty the Custom CSS box and untick **Shutdown source when not visible**.
 4. Scan the QR code with your phone and start scoring.
 
-For StreamYard, add the scorebug in OBS and send OBS to StreamYard as a virtual camera.
+The same link works in Streamlabs, vMix, XSplit, Wirecast, Ecamm Live and PRISM. For StreamYard, add the scorebug in OBS and send OBS to StreamYard as a virtual camera.
 
 ![A gridiron scorebug over a match on stream, beside the phone that scores it](assets/stream-and-phone-1920x1080.webp)
 
@@ -63,7 +66,8 @@ This repository contains public product information and release downloads. The a
 
 ## Learn more
 
-- [OBS setup](https://uscore.club/obs.html)
+- [Setup](https://uscore.club/obs.html)
+- [Stream Deck plugin](https://uscore.club/stream-deck.html)
 - [All sports](https://uscore.club/sports.html)
 - [Scorebug gallery](https://uscore.club/gallery.html)
 - [uScore Live](https://uscore.club/live.html)
